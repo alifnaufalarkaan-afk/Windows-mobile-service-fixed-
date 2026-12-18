@@ -21,7 +21,13 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
-
+      - name: Ekstrak ZIP proyek
+        run: |
+          unzip -o WMS-Android-project.zip
+          if [ -d "WMS-Android" ]; then
+            cp -rn WMS-Android/* .
+          fi
+          
       - name: Build Debug APK
         run: |
           gradle :android:wms-core:assembleDebug :android:wms-services:assembleDebug
