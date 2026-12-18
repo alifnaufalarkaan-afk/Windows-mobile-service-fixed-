@@ -1,0 +1,14 @@
+WMS MVP BUILD STATUS
+====================
+
+Source project: CREATED
+Gradle files: CREATED
+WMS Services installer flow: IMPLEMENTED IN SOURCE
+WMS Core AIDL service: IMPLEMENTED IN SOURCE
+Embedded Core packaging script: CREATED
+Android XML manifests/resources: CREATED
+
+APK compilation: NOT RUN
+Reason: This build environment has Java 21 but no Android SDK, no Gradle installation, and no Android build tools (aapt2, d8, apksigner). Downloading the official Android command-line tools was attempted, but network DNS access to dl.google.com was unavailable.
+
+Do not treat this project as a tested APK release. Build it with Android SDK Platform 36, Build Tools 36.0.0, Gradle 8.13, and JDK 17+ using ./build-wms.sh.
